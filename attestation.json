@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.gabarit",
   "repo": "NDesumeur/neodex-plugin-gabarit",
-  "version": "1.3.0",
-  "sha256": "e94ab1befccc4c09c86ff1eec1f77664c1ffba1cd027d30abdd8c06e43c7b572",
-  "approvedAt": "2026-11-25T17:16:42.495Z",
+  "version": "1.3.1",
+  "sha256": "e5b9fa4d90e8ec753d0c1849474f3bfd23279bd6bb5b356bb86c704f54a93f04",
+  "approvedAt": "2026-12-03T13:21:54.479Z",
   "neobase": ">=4.0.0",
-  "signature": "ZDPSl/57gmktEg/w9+nemvvcTSo+7PtqAeU+hyIwmb1IkNCYwhjK6qetUZYHM04OLMyIKCr2JmMLtfMbQqlXDA=="
+  "signature": "pJAsAuSqTez9qTvvg3CXPg4Ye8FOvEPt1U10LeaZL5BQ7i1mrT63zh4xC1IjvmMrCk0J3o8jeSpwF6LvQgwzBw=="
 }
